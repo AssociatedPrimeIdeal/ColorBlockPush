@@ -13,3 +13,5 @@ Features:
 - Restart, automatic next-level progression, and animated movement/removal.
 
 The game is a dependency-free static site. Open `index.html` locally or publish the repository with GitHub Pages.
+
+Play online: https://associatedprimeideal.github.io/ColorBlockPush/
