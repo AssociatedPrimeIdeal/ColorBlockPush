@@ -8,6 +8,7 @@ Features:
 
 - Four-edge-color levels that are always solvable.
 - Random pixel-art boards, with optional image-to-board conversion in Settings.
+- Uploaded images are reduced to four dominant colors, which become the four edge colors.
 - The first level is based on the penguin icon from the author's homepage.
 - Custom board dimensions and edge colors.
 - Touch swipes, arrow keys, WASD, and on-screen controls.
