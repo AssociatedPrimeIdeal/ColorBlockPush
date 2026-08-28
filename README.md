@@ -8,9 +8,10 @@ Features:
 
 - Four-edge-color levels that are always solvable.
 - Random pixel-art boards, with optional image-to-board conversion in Settings.
+- The first level is based on the penguin icon from the author's homepage.
 - Custom board dimensions and edge colors.
 - Touch swipes, arrow keys, WASD, and on-screen controls.
-- Restart, automatic next-level progression, and animated movement/removal.
+- Restart, automatic next-level progression, and animated movement/removal with powder-like particles.
 
 The game is a dependency-free static site. Open `index.html` locally or publish the repository with GitHub Pages.
 
