@@ -13,6 +13,8 @@ Features:
 - Touch swipes, arrow keys, WASD, and on-screen controls.
 - Restart, automatic next-level progression, and animated movement/removal with powder-like particles.
 
+Every level is generated from a known solution: the game simulates repeated edge pushes on the pixel shape first, assigns each tile the color of the push that removes it, and then uses that colored board. This accounts for blockers instead of relying on random colors.
+
 The game is a dependency-free static site. Open `index.html` locally or publish the repository with GitHub Pages.
 
 Play online: https://associatedprimeideal.github.io/ColorBlockPush/
